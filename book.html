@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book &amp; Contact — Ace by Ceasar Enyakoit</title>
+  <meta name="description" content="Draft a booking message straight to WhatsApp, reach out directly by phone, email, or Instagram, and check service areas from Jinja, Uganda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Ace home">ace</a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="photos.html">Photos</a>
+      <a href="films.html">Films</a>
+      <a href="art.html">Art &amp; design</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="book.html" aria-current="page" class="nav-cta">Book</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <div class="mobile-menu__top">
+      <a class="wordmark" href="index.html">ace</a>
+      <button type="button" class="mobile-menu__close">Close ✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="photos.html">Photos <span>→</span></a>
+      <a href="films.html">Films <span>→</span></a>
+      <a href="art.html">Art &amp; design <span>→</span></a>
+      <a href="services.html">Services <span>→</span></a>
+      <a href="about.html">About <span>→</span></a>
+      <a href="book.html" aria-current="page">Book <span>→</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Ceasar Enyakoit · Jinja, Uganda</p>
+  </dialog>
+
+  <main id="main">
+    <!-- Bold Opening Hero -->
+    <section class="page-hero blue">
+      <div class="wrap page-hero__grid">
+        <div class="page-hero__copy">
+          <span class="eyebrow">Jinja, Uganda · Easy, direct booking</span>
+          <h1>Let’s plan<br>something real.</h1>
+          <p class="lead">Tell me about your wedding, ministry gathering, portrait session, painting, or design idea. Your message writes itself live below — send it straight to WhatsApp when you’re happy with it.</p>
+          <div class="btn-row">
+            <a class="btn btn--lime" href="#booking-section">Start your message ↓</a>
+            <a class="btn btn--ghost" href="#channels">Direct contacts</a>
+          </div>
+        </div>
+        <div class="card tang card--flat" style="box-shadow:var(--shadow-deep);min-height:290px;">
+          <span class="eyebrow" style="width:fit-content;">No stiff forms</span>
+          <h3>Just a normal conversation.</h3>
+          <p>You don’t need every detail figured out yet. Even a rough month, town, and idea is plenty to get started.</p>
+          <ul class="card__list" style="margin-top:8px;">
+            <li>Live WhatsApp message preview as you type</li>
+            <li>Copy message or open an email draft in one tap</li>
+            <li>Clear notice until real contact numbers are added</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Booking Builder + Live Message Preview -->
+    <section class="pad tang" id="booking-section">
+      <div class="wrap book-layout">
+        <div class="book-panel stack">
+          <div class="stack-sm">
+            <span class="eyebrow">Booking builder</span>
+            <h2>Build your message</h2>
+            <p style="opacity:0.78;">Pick a service and fill only what you know. Everything updates the preview card live.</p>
+          </div>
+
+          <form id="booking-form" class="field-grid" novalidate>
+            <div class="field">
+              <label>Quick pick a service</label>
+              <div class="service-chips" role="group" aria-label="Choose service">
+                <button type="button" class="service-chip" data-service-chip="Photography" aria-pressed="true">Photography</button>
+                <button type="button" class="service-chip" data-service-chip="Videography" aria-pressed="false">Videography</button>
+                <button type="button" class="service-chip" data-service-chip="Studio shoot" aria-pressed="false">Studio shoot</button>
+                <button type="button" class="service-chip" data-service-chip="Brand design" aria-pressed="false">Brand design</button>
+                <button type="button" class="service-chip" data-service-chip="Custom painting" aria-pressed="false">Custom painting</button>
+                <button type="button" class="service-chip" data-service-chip="Editing" aria-pressed="false">Editing</button>
+                <button type="button" class="service-chip" data-service-chip="Tents or decor" aria-pressed="false">Tents or decor</button>
+              </div>
+            </div>
+
+            <div class="field-grid field-grid--2">
+              <div class="field">
+                <label for="b-name">Your name *</label>
+                <input id="b-name" name="name" type="text" placeholder="e.g. Sarah" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="b-service">Service</label>
+                <select id="b-service" name="service">
+                  <option value="Photography">Photography</option>
+                  <option value="Videography">Videography</option>
+                  <option value="Studio shoot">Studio shoot</option>
+                  <option value="Brand design">Brand design</option>
+                  <option value="Custom painting">Custom painting</option>
+                  <option value="Editing">Editing</option>
+                  <option value="Tents or decor">Tents or decor</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-grid field-grid--2">
+              <div class="field">
+                <label for="b-date">Preferred date (optional)</label>
+                <input id="b-date" name="date" type="date">
+              </div>
+              <div class="field">
+                <label for="b-location">Town / venue (optional)</label>
+                <input id="b-location" name="location" type="text" placeholder="e.g. Jinja, Main Street">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="b-details">Tell me about the occasion or idea</label>
+              <textarea id="b-details" name="details" rows="4" placeholder="What are we celebrating or creating? Any mood, guest count, or questions you want to share..."></textarea>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="btn btn--blue" id="send-whatsapp">Send on WhatsApp →</button>
+              <button type="button" class="btn btn--ghost" id="copy-message">Copy message</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Live Preview Card -->
+        <aside class="preview-card" aria-label="Live message preview">
+          <div class="stack-sm">
+            <span class="eyebrow">Live preview</span>
+            <h3>Your message to Ace</h3>
+            <p style="opacity:0.76;font-size:0.92rem;">This exact text opens in WhatsApp or copies straight to your clipboard.</p>
+          </div>
+          <div class="message-bubble" id="message-preview" aria-live="polite"></div>
+          <div class="btn-row">
+            <a class="btn btn--lime" id="draft-email" href="#">Draft in email →</a>
+          </div>
+          <div class="form-status" id="booking-status" role="status" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Direct Contact Channels -->
+    <section class="pad paper" id="channels">
+      <div class="wrap stack">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Direct channels</span>
+          <h2>Reach out your way.</h2>
+          <p class="lead">Add Ceasar’s real details once in <code>assets/config.js</code> and every card below becomes a live one-tap button.</p>
+        </div>
+        <div class="bento bento--4" id="contact-channels"></div>
+      </div>
+    </section>
+
+    <!-- Service Areas (Typographic Visual, no fake map pins) -->
+    <section class="pad white">
+      <div class="wrap area-orbit rv">
+        <div class="orbit-rings" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <div class="orbit-center">Jinja<br>Uganda</div>
+        </div>
+        <div class="stack">
+          <span class="eyebrow" style="width:fit-content;">Service areas</span>
+          <h2>Rooted in Jinja.<br>Open to travel.</h2>
+          <p style="opacity:0.84;">My base is Jinja, Uganda. For events further away, mention the town in your message so we can agree honestly on travel and timing.</p>
+          <div class="area-list" id="service-areas-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What Happens After You Send -->
+    <section class="pad lime">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">After you hit send</span>
+          <h2>No black holes. Just clear replies.</h2>
+        </div>
+        <div class="bento bento--3">
+          <div class="card ink rv">
+            <span class="card__num">Step 01</span>
+            <h3>I read &amp; reply personally</h3>
+            <p>No automated bots — you hear straight back from me with any quick follow-up questions.</p>
+          </div>
+          <div class="card white rv rv-delay-1">
+            <span class="card__num">Step 02</span>
+            <h3>Scope, date &amp; honest quote</h3>
+            <p>We align on what you need captured or created, check university class timing if needed, and agree the price.</p>
+          </div>
+          <div class="card pink rv rv-delay-2">
+            <span class="card__num">Step 03</span>
+            <h3>Confirmed &amp; ready</h3>
+            <p>Once we agree, I share simple next steps to lock your date and plan the shots together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="next-step ink">
+      <div class="next-step__inner">
+        <div class="stack-sm">
+          <span class="eyebrow">Still browsing?</span>
+          <h2>Take another look<br>around the site.</h2>
+          <p class="lead">Revisit the galleries, films, or answers to common questions anytime.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lime" href="index.html">Back to Home →</a>
+          <a class="btn btn--ghost" href="services.html#faqs">Read FAQs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-wordmark" href="index.html">ace</a>
+        <p style="opacity:0.8;">Ceasar Enyakoit<br>Jinja, Uganda</p>
+        <p style="opacity:0.65;font-size:0.9rem;margin-top:10px;">Videography student at Victoria University · Photographer · Painter · Brand designer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="art.html">Art &amp; design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="services.html">Services &amp; FAQs</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="book.html">Book a date</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul id="footer-contacts"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Ace by Ceasar Enyakoit.</span>
+      <span>Sample media marked clearly until replaced with Ceasar’s work.</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+

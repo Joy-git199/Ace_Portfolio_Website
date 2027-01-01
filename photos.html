@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Photos — Ace by Ceasar Enyakoit</title>
+  <meta name="description" content="Browse photography categories — ministry, weddings, portraits, events, and nature — featured stories, and full-screen gallery viewer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Ace home">ace</a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="photos.html" aria-current="page">Photos</a>
+      <a href="films.html">Films</a>
+      <a href="art.html">Art &amp; design</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="book.html" class="nav-cta">Book</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <div class="mobile-menu__top">
+      <a class="wordmark" href="index.html">ace</a>
+      <button type="button" class="mobile-menu__close">Close ✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="photos.html" aria-current="page">Photos <span>→</span></a>
+      <a href="films.html">Films <span>→</span></a>
+      <a href="art.html">Art &amp; design <span>→</span></a>
+      <a href="services.html">Services <span>→</span></a>
+      <a href="about.html">About <span>→</span></a>
+      <a href="book.html">Book <span>→</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Ceasar Enyakoit · Jinja, Uganda</p>
+  </dialog>
+
+  <main id="main">
+    <!-- Opening Visual Hero -->
+    <section class="page-hero sun">
+      <div class="wrap page-hero__grid">
+        <div class="page-hero__copy">
+          <span class="eyebrow">Photography · 5 categories</span>
+          <h1>Stillness<br>that breathes.</h1>
+          <p class="lead">Ministry gatherings, weddings, quiet portraits, celebrations, and the wild details of nature — captured raw without forcing the moment.</p>
+          <p class="sample-note" style="margin-top:20px;">All current photos are <strong>sample Unsplash placeholders</strong> waiting to be swapped with Ceasar’s real photography in <code>assets/config.js</code>.</p>
+          <div class="btn-row">
+            <a class="btn" href="#gallery-section">Browse gallery ↓</a>
+            <a class="btn btn--ghost" href="#stories-section">Read featured stories</a>
+          </div>
+        </div>
+        <div class="page-hero__media">
+          <span class="sample-tag">Sample photo</span>
+          <img id="photos-hero-img" src="https://images.unsplash.com/photo-1551357176-cef3fa140606?auto=format&fit=crop&q=80&w=1400" alt="Still water reflecting quiet sky — sample photo">
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Stories -->
+    <section class="pad paper" id="stories-section">
+      <div class="wrap stack-lg">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Featured stories</span>
+          <h2>Moments worth slowing down for</h2>
+          <p class="lead">Short notes on what I look for across ministry, weddings, and the natural light around Jinja.</p>
+        </div>
+        <div class="stack-lg" id="photo-stories"></div>
+      </div>
+    </section>
+
+    <!-- Sticky Category Filter Bar -->
+    <div class="filter-bar" id="gallery-section" role="region" aria-label="Filter photos by category">
+      <div class="filter-bar__inner">
+        <div class="pill-row">
+          <button type="button" class="pill" data-photo-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pill" data-photo-filter="ministry" aria-pressed="false">Ministry</button>
+          <button type="button" class="pill" data-photo-filter="weddings" aria-pressed="false">Weddings</button>
+          <button type="button" class="pill" data-photo-filter="portraits" aria-pressed="false">Portraits</button>
+          <button type="button" class="pill" data-photo-filter="events" aria-pressed="false">Events</button>
+          <button type="button" class="pill" data-photo-filter="nature" aria-pressed="false">Nature</button>
+        </div>
+        <span class="filter-count" id="photo-count" aria-live="polite">13 photos</span>
+      </div>
+    </div>
+
+    <!-- Filterable Gallery + Lightbox -->
+    <section class="pad-sm white">
+      <div class="wrap">
+        <p style="font-size:0.95rem;opacity:0.78;">Tap any photo to open the full-screen viewer. Use the arrows, swipe on phone, or press ← / → on your keyboard.</p>
+        <div class="photo-grid" id="photo-gallery"></div>
+      </div>
+    </section>
+
+    <!-- How I Edit & Deliver -->
+    <section class="pad ink">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Behind the frames</span>
+          <h2>Honest light,<br>never over-cooked.</h2>
+        </div>
+        <div class="bento bento--3">
+          <div class="card blue rv">
+            <span class="card__num">01 · Shooting</span>
+            <h3>Natural presence</h3>
+            <p>I blend into the room instead of interrupting it, so hands, tears, and laughter stay real.</p>
+          </div>
+          <div class="card pink rv rv-delay-1">
+            <span class="card__num">02 · Editing</span>
+            <h3>Warm, true colour</h3>
+            <p>Retouching and colour work keep skin tones natural and protect the mood the day actually had.</p>
+          </div>
+          <div class="card lime rv rv-delay-2">
+            <span class="card__num">03 · Delivery</span>
+            <h3>Ready to keep &amp; share</h3>
+            <p>Clean high-resolution files alongside easy phone-sized versions for WhatsApp, albums, and print.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="next-step blue">
+      <div class="next-step__inner">
+        <div class="stack-sm">
+          <span class="eyebrow">Next step</span>
+          <h2>See how the eye<br>moves in film.</h2>
+          <p class="lead">Check out upcoming reels or ask about booking photography for your date.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lime" href="films.html">Next: Films →</a>
+          <a class="btn btn--ghost" href="book.html?service=Photography">Book photography</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-wordmark" href="index.html">ace</a>
+        <p style="opacity:0.8;">Ceasar Enyakoit<br>Jinja, Uganda</p>
+        <p style="opacity:0.65;font-size:0.9rem;margin-top:10px;">Videography student at Victoria University · Photographer · Painter · Brand designer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="art.html">Art &amp; design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="services.html">Services &amp; FAQs</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="book.html">Book a date</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul id="footer-contacts"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Ace by Ceasar Enyakoit.</span>
+      <span>Sample media marked clearly until replaced with Ceasar’s work.</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+

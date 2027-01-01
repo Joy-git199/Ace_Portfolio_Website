@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ace by Ceasar Enyakoit — Photography, Film, Art & Design</title>
+  <meta name="description" content="Ace by Ceasar Enyakoit in Jinja, Uganda. Raw moments, nature, photography, videography, brand design, custom paintings, and event add-ons.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Ace home">ace</a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="photos.html">Photos</a>
+      <a href="films.html">Films</a>
+      <a href="art.html">Art &amp; design</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="book.html" class="nav-cta">Book</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <div class="mobile-menu__top">
+      <a class="wordmark" href="index.html">ace</a>
+      <button type="button" class="mobile-menu__close">Close ✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html" aria-current="page">Home <span>→</span></a>
+      <a href="photos.html">Photos <span>→</span></a>
+      <a href="films.html">Films <span>→</span></a>
+      <a href="art.html">Art &amp; design <span>→</span></a>
+      <a href="services.html">Services <span>→</span></a>
+      <a href="about.html">About <span>→</span></a>
+      <a href="book.html">Book <span>→</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Ceasar Enyakoit · Jinja, Uganda</p>
+  </dialog>
+
+  <main id="main">
+    <!-- Signature Sticky Scroll-Zoom Hero -->
+    <section class="zoom-hero" id="zoom-hero" aria-label="Opening showcase">
+      <div class="zoom-hero__stick">
+        <div class="zoom-hero__frame">
+          <img id="home-hero-img" src="https://images.unsplash.com/photo-1583140311890-080463e25966?auto=format&fit=crop&q=80&w=2000" alt="Lone tree across an open green field — sample image">
+        </div>
+        <div class="zoom-hero__scrim"></div>
+        <h1 class="zoom-hero__title">Look<br>again.</h1>
+        <div class="zoom-hero__bottom">
+          <p class="zoom-hero__cap">Raw moments and overlooked beauty. Photography, film, painting, and brand design by Ceasar Enyakoit, Jinja.</p>
+          <span class="scroll-cue">Scroll to open ↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-lit Manifesto (first person voice) -->
+    <section class="pad paper">
+      <div class="wrap stack-lg">
+        <span class="eyebrow">Jinja, Uganda · About 10 years behind the eye</span>
+        <p class="say" data-say>The best part of the day usually happens while everyone is looking somewhere else. That is where I point the camera.</p>
+        <div class="btn-row">
+          <a class="btn btn--blue" href="photos.html">Explore photos →</a>
+          <a class="btn btn--ghost" href="about.html">Read my story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Swipe Reel -->
+    <section class="ink">
+      <div class="wrap reel-head">
+        <div class="stack-sm">
+          <span class="eyebrow">Visual preview</span>
+          <h2 class="rv">Swipe the wild side</h2>
+          <p style="opacity:0.78;">Sample frames from Unsplash standing in until Ceasar’s real archive is dropped into <code>assets/config.js</code>.</p>
+        </div>
+        <div class="reel-controls">
+          <button type="button" class="icon-btn" id="reel-prev" aria-label="Scroll reel left">←</button>
+          <button type="button" class="icon-btn" id="reel-next" aria-label="Scroll reel right">→</button>
+        </div>
+      </div>
+      <div class="reel" id="home-reel" aria-label="Featured sample photos"></div>
+    </section>
+
+    <!-- Explore Separate Pages -->
+    <section class="pad paper">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Step inside each world</span>
+          <h2>One eye.<br>Separate rooms.</h2>
+          <p class="lead">Every side of Ace has its own full page — browse the stillness, the motion, or the brush.</p>
+        </div>
+        <div class="chapter-grid">
+          <a href="photos.html" class="chapter-card blue rv">
+            <div class="chapter-card__img">
+              <span class="sample-tag">Sample photo</span>
+              <img id="prev-photos" loading="lazy" src="https://images.unsplash.com/photo-1551357176-cef3fa140606?auto=format&fit=crop&q=80&w=900" alt="Still water reflecting sky">
+            </div>
+            <div class="chapter-card__body">
+              <h3>Photos</h3>
+              <p>Ministry, weddings, portraits, events, and nature — plus featured stories and a full-screen viewer.</p>
+              <span class="card-link">Open Photos →</span>
+            </div>
+          </a>
+          <a href="films.html" class="chapter-card pink rv rv-delay-1">
+            <div class="chapter-card__img">
+              <span class="sample-tag">Sample frame</span>
+              <img id="prev-films" loading="lazy" src="https://images.unsplash.com/photo-1606111267467-0f91f27e979d?auto=format&fit=crop&q=80&w=900" alt="Warm sunset silhouettes">
+            </div>
+            <div class="chapter-card__body">
+              <h3>Films</h3>
+              <p>Student reels in progress at Victoria University, event cuts, ministry stories, and how I approach motion.</p>
+              <span class="card-link">Open Films →</span>
+            </div>
+          </a>
+          <a href="art.html" class="chapter-card lime rv rv-delay-2">
+            <div class="chapter-card__img">
+              <span class="sample-tag">Sample visual</span>
+              <img id="prev-art" loading="lazy" src="https://images.unsplash.com/photo-1581918629062-2b6cfdd04060?auto=format&fit=crop&q=80&w=900" alt="Lone tree in open landscape">
+            </div>
+            <div class="chapter-card__body">
+              <h3>Art &amp; design</h3>
+              <p>Separate galleries for custom paintings, logos, and posters — plus how to commission your own piece.</p>
+              <span class="card-link">Open Art &amp; design →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- One Eye, Many Crafts -->
+    <section class="pad white">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">What I do</span>
+          <h2>Many crafts.<br>One honest eye.</h2>
+        </div>
+        <div class="bento">
+          <div class="card blue rv">
+            <div class="stack-sm">
+              <span class="card__num">01</span>
+              <h3>Photography</h3>
+              <p>Ministries, weddings, events, portraits, and quiet nature work.</p>
+            </div>
+            <a class="card-link" href="services.html">See what’s included →</a>
+          </div>
+          <div class="card pink rv rv-delay-1">
+            <div class="stack-sm">
+              <span class="card__num">02</span>
+              <h3>Videography</h3>
+              <p>Highlight films and story-driven motion edits. Currently studying at Victoria University.</p>
+            </div>
+            <a class="card-link" href="films.html">Explore films →</a>
+          </div>
+          <div class="card sun rv rv-delay-2">
+            <div class="stack-sm">
+              <span class="card__num">03</span>
+              <h3>Brand design</h3>
+              <p>Simple wordmarks, logos, event posters, and visual identities.</p>
+            </div>
+            <a class="card-link" href="art.html#sec-logos">View design →</a>
+          </div>
+          <div class="card lime rv">
+            <div class="stack-sm">
+              <span class="card__num">04</span>
+              <h3>Custom paintings</h3>
+              <p>Original hand-painted pieces made around your space or story.</p>
+            </div>
+            <a class="card-link" href="art.html#sec-paintings">See paintings →</a>
+          </div>
+          <div class="card tang rv rv-delay-1">
+            <div class="stack-sm">
+              <span class="card__num">05</span>
+              <h3>Editing &amp; studio</h3>
+              <p>Photo retouching, colour grading, video cuts, and studio portraits by booking.</p>
+            </div>
+            <a class="card-link" href="services.html">View services →</a>
+          </div>
+          <div class="card ink rv rv-delay-2">
+            <div class="stack-sm">
+              <span class="card__num">06</span>
+              <h3>Event add-ons</h3>
+              <p>Tents, equipment, and a decorating team coordinated under one roof.</p>
+            </div>
+            <a class="card-link" href="book.html?service=Tents+or+decor">Ask about dates →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- From Hello to Gallery -->
+    <section class="pad sun">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Simple process</span>
+          <h2>From hello to gallery</h2>
+        </div>
+        <div class="bento bento--4">
+          <div class="card ink rv">
+            <span class="card__num">Step 01</span>
+            <h3>Say hello</h3>
+            <p>Share the date, place, and occasion using the booking form or WhatsApp.</p>
+          </div>
+          <div class="card blue rv rv-delay-1">
+            <span class="card__num">Step 02</span>
+            <h3>Plan it</h3>
+            <p>We agree on what matters to capture, the timeline, and an honest quote.</p>
+          </div>
+          <div class="card pink rv rv-delay-2">
+            <span class="card__num">Step 03</span>
+            <h3>Shoot day</h3>
+            <p>I stay calm and watch for the real moments nobody rehearsed.</p>
+          </div>
+          <div class="card tang rv rv-delay-3">
+            <span class="card__num">Step 04</span>
+            <h3>Relive it</h3>
+            <p>Receive edited photos, motion cuts, designs, or your finished painting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Placeholder for Client Notes (No invented testimonials!) -->
+    <section class="pad paper">
+      <div class="wrap stack">
+        <span class="eyebrow">Kind words · Coming soon</span>
+        <h2 class="rv">Real voices live here.</h2>
+        <div class="bento bento--2">
+          <div class="card lime card--flat rv">
+            <span class="sample-tag" style="width:fit-content;">Placeholder slot</span>
+            <h3>Waiting for the first verified quote.</h3>
+            <p>No made-up reviews here. Drop real feedback from a ministry leader, couple, or design client into this slot whenever you have permission to share it.</p>
+          </div>
+          <div class="card white card--flat rv rv-delay-1" style="border:2px dashed rgba(20,16,43,0.2);">
+            <span class="sample-tag sample-tag--light" style="width:fit-content;">Placeholder slot</span>
+            <h3>Room for the next story.</h3>
+            <p>Want to leave a short note after we work together? Send it over WhatsApp and I will add it right here with your name (or initials, if you prefer).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="next-step pink">
+      <div class="next-step__inner">
+        <div class="stack-sm">
+          <span class="eyebrow">Next step</span>
+          <h2>Ministries, weddings,<br>every honest occasion.</h2>
+          <p class="lead">Based in Jinja, Uganda. Tell me what you’re planning and let’s check the date.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lime" href="book.html">Check a date →</a>
+          <a class="btn btn--ghost" href="services.html">See services &amp; FAQs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-wordmark" href="index.html">ace</a>
+        <p style="opacity:0.8;">Ceasar Enyakoit<br>Jinja, Uganda</p>
+        <p style="opacity:0.65;font-size:0.9rem;margin-top:10px;">Videography student at Victoria University · Photographer · Painter · Brand designer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="art.html">Art &amp; design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="services.html">Services &amp; FAQs</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="book.html">Book a date</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul id="footer-contacts"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Ace by Ceasar Enyakoit.</span>
+      <span>Sample media marked clearly until replaced with Ceasar’s work.</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+

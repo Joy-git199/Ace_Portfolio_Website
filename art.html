@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Art &amp; Design — Ace by Ceasar Enyakoit</title>
+  <meta name="description" content="Separate galleries for custom paintings, logos, and posters — plus how to commission a piece from Ceasar Enyakoit in Jinja.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Ace home">ace</a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="photos.html">Photos</a>
+      <a href="films.html">Films</a>
+      <a href="art.html" aria-current="page">Art &amp; design</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="book.html" class="nav-cta">Book</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <div class="mobile-menu__top">
+      <a class="wordmark" href="index.html">ace</a>
+      <button type="button" class="mobile-menu__close">Close ✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="photos.html">Photos <span>→</span></a>
+      <a href="films.html">Films <span>→</span></a>
+      <a href="art.html" aria-current="page">Art &amp; design <span>→</span></a>
+      <a href="services.html">Services <span>→</span></a>
+      <a href="about.html">About <span>→</span></a>
+      <a href="book.html">Book <span>→</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Ceasar Enyakoit · Jinja, Uganda</p>
+  </dialog>
+
+  <main id="main">
+    <!-- Expressive Split Hero -->
+    <section class="page-hero pink">
+      <div class="wrap page-hero__grid">
+        <div class="page-hero__copy">
+          <span class="eyebrow">Paintings · Logos · Posters</span>
+          <h1>Paint &amp;<br>pixels.</h1>
+          <p class="lead">Sometimes an idea asks for a brush and texture. Sometimes it needs a clean wordmark that reads sharply from across the road. I make both.</p>
+          <p class="sample-note" style="margin-top:20px;">All gallery cards below use <strong>original colour-study placeholders</strong> so nothing feels broken — swap in photos of Ceasar’s real artwork in <code>assets/config.js</code>.</p>
+          <div class="btn-row">
+            <a class="btn btn--lime" href="#sec-paintings">Browse galleries ↓</a>
+            <a class="btn btn--ghost" href="#commission">How to commission</a>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <div style="border-radius:26px;aspect-ratio:4/5;background:linear-gradient(180deg,#2b3cff 0 42%,#ff6a1a 42% 62%,#ffd21f 62% 100%);padding:18px;display:flex;align-items:flex-end;box-shadow:var(--shadow-deep);">
+            <span class="sample-tag">Paintings</span>
+          </div>
+          <div style="border-radius:26px;aspect-ratio:4/5;background:#14102b;color:#c8f53c;padding:22px;display:flex;flex-direction:column;justify-content:space-between;transform:translateY(24px);box-shadow:var(--shadow-deep);">
+            <span class="sample-tag sample-tag--light">Logos</span>
+            <span style="font-size:3rem;font-weight:800;letter-spacing:-0.05em;line-height:0.9;">ace</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Switcher Filter Bar -->
+    <div class="filter-bar" role="region" aria-label="Filter art and design gallery">
+      <div class="filter-bar__inner">
+        <div class="pill-row">
+          <button type="button" class="pill" data-art-filter="all" aria-pressed="true">Show all</button>
+          <button type="button" class="pill" data-art-filter="paintings" aria-pressed="false">Paintings</button>
+          <button type="button" class="pill" data-art-filter="logos" aria-pressed="false">Logos</button>
+          <button type="button" class="pill" data-art-filter="posters" aria-pressed="false">Posters</button>
+        </div>
+        <span class="filter-count">Tap any piece to enlarge</span>
+      </div>
+    </div>
+
+    <!-- Separate Gallery 1: Paintings -->
+    <section class="pad paper" id="sec-paintings">
+      <div class="wrap stack">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Gallery 01</span>
+          <h2>Custom paintings</h2>
+          <p class="lead">Hand-painted pieces shaped around your mood, colour world, and wall space. Currently showing sample canvas studies.</p>
+        </div>
+        <div class="art-grid" id="paintings-grid"></div>
+      </div>
+    </section>
+
+    <!-- Separate Gallery 2: Logos -->
+    <section class="pad white" id="sec-logos">
+      <div class="wrap stack">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Gallery 02</span>
+          <h2>Logos &amp; wordmarks</h2>
+          <p class="lead">Clean marks designed to stay crisp on profile photos, stickers, shirts, and large banners. Currently showing sample typographic specimens.</p>
+        </div>
+        <div class="art-grid" id="logos-grid"></div>
+      </div>
+    </section>
+
+    <!-- Separate Gallery 3: Posters -->
+    <section class="pad sun" id="sec-posters">
+      <div class="wrap stack">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Gallery 03</span>
+          <h2>Posters &amp; flyers</h2>
+          <p class="lead">Announcements built to stop a thumb mid-scroll and stay readable in print. Currently showing sample layout slots.</p>
+        </div>
+        <div class="art-grid" id="posters-grid"></div>
+      </div>
+    </section>
+
+    <!-- Two Worlds, One Eye -->
+    <section class="pad ink">
+      <div class="wrap bento bento--2" style="margin-top:0;">
+        <div class="card blue rv">
+          <span class="eyebrow" style="width:fit-content;">With a brush</span>
+          <h3>Texture you can stand in front of.</h3>
+          <p>Colour mixing, drying layers, and imperfect marks give a room warmth that no stock print ever quite manages.</p>
+        </div>
+        <div class="card tang rv rv-delay-1">
+          <span class="eyebrow" style="width:fit-content;">On a screen</span>
+          <h3>Clarity built for real people.</h3>
+          <p>Simple hierarchy, legible typography, and bold colours so your event or brand feels unmistakably yours at a glance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Commission -->
+    <section class="pad lime" id="commission">
+      <div class="wrap stack-lg">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Commission process</span>
+          <h2>How to commission<br>a piece or identity.</h2>
+        </div>
+        <div class="bento bento--4">
+          <div class="card ink rv">
+            <span class="card__num">01 · Idea</span>
+            <h3>Share the feeling</h3>
+            <p>Send references, words, size, or the event details you want the piece to carry.</p>
+          </div>
+          <div class="card white rv rv-delay-1">
+            <span class="card__num">02 · Direction</span>
+            <h3>Agree scope &amp; sketch</h3>
+            <p>We align on palette, layout direction, price, and realistic timeline before making starts.</p>
+          </div>
+          <div class="card blue rv rv-delay-2">
+            <span class="card__num">03 · Making</span>
+            <h3>Craft &amp; check-in</h3>
+            <p>You see progress so we can gently fine-tune before the final layer or export.</p>
+          </div>
+          <div class="card pink rv rv-delay-3">
+            <span class="card__num">04 · Delivery</span>
+            <h3>Ready to hang or post</h3>
+            <p>Collect your finished painting, or receive crisp print and phone-ready design files.</p>
+          </div>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="book.html?service=Custom+painting">Commission a painting →</a>
+          <a class="btn btn--ghost" href="book.html?service=Brand+design">Start a logo or poster</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="next-step blue">
+      <div class="next-step__inner">
+        <div class="stack-sm">
+          <span class="eyebrow">Next step</span>
+          <h2>See every service<br>and how we work.</h2>
+          <p class="lead">Detailed inclusions, honest package tiers, and answers to common questions.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lime" href="services.html">Next: Services →</a>
+          <a class="btn btn--ghost" href="book.html">Ask for a quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-wordmark" href="index.html">ace</a>
+        <p style="opacity:0.8;">Ceasar Enyakoit<br>Jinja, Uganda</p>
+        <p style="opacity:0.65;font-size:0.9rem;margin-top:10px;">Videography student at Victoria University · Photographer · Painter · Brand designer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="art.html">Art &amp; design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="services.html">Services &amp; FAQs</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="book.html">Book a date</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul id="footer-contacts"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Ace by Ceasar Enyakoit.</span>
+      <span>Sample media marked clearly until replaced with Ceasar’s work.</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Films — Ace by Ceasar Enyakoit</title>
+  <meta name="description" content="Upcoming videography reels, event highlights, ministry stories, and my filming approach as a student at Victoria University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Ace home">ace</a>
+    <nav class="desktop-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="photos.html">Photos</a>
+      <a href="films.html" aria-current="page">Films</a>
+      <a href="art.html">Art &amp; design</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="book.html" class="nav-cta">Book</a>
+    </nav>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </header>
+
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Site navigation">
+    <div class="mobile-menu__top">
+      <a class="wordmark" href="index.html">ace</a>
+      <button type="button" class="mobile-menu__close">Close ✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home <span>→</span></a>
+      <a href="photos.html">Photos <span>→</span></a>
+      <a href="films.html" aria-current="page">Films <span>→</span></a>
+      <a href="art.html">Art &amp; design <span>→</span></a>
+      <a href="services.html">Services <span>→</span></a>
+      <a href="about.html">About <span>→</span></a>
+      <a href="book.html">Book <span>→</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Ceasar Enyakoit · Jinja, Uganda</p>
+  </dialog>
+
+  <main id="main">
+    <!-- Opening Visual Hero -->
+    <section class="page-hero blue">
+      <div class="wrap page-hero__grid">
+        <div class="page-hero__copy">
+          <span class="eyebrow">Videography · Student reel in progress</span>
+          <h1>Moments<br>in motion.</h1>
+          <p class="lead">I am studying videography at Victoria University — learning framing, sound, and pacing in the classroom while shaping real stories outside it.</p>
+          <p class="sample-note" style="margin-top:20px;">No finished videos are linked yet. Each card below is an <strong>honest reel slot</strong> ready for a YouTube, Vimeo, or MP4 link in <code>assets/config.js</code>.</p>
+          <div class="btn-row">
+            <a class="btn btn--lime" href="#featured-stage">Featured reel ↓</a>
+            <a class="btn btn--ghost" href="book.html?service=Videography">Ask about filming</a>
+          </div>
+        </div>
+        <div class="page-hero__media page-hero__media--landscape">
+          <span class="sample-tag">Sample film frame</span>
+          <img id="films-hero-img" src="https://images.unsplash.com/photo-1606111267467-0f91f27e979d?auto=format&fit=crop&q=80&w=1200" alt="Warm sunset silhouettes — sample film frame">
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Reel Stage -->
+    <section class="pad ink" id="featured-stage">
+      <div class="wrap stack-lg">
+        <div class="stack-sm rv">
+          <span class="eyebrow">Main screening slot</span>
+          <h2>Featured reel</h2>
+          <p style="opacity:0.8;">Tap play to inspect the preview modal — ready to stream once Ceasar’s reel link is pasted in.</p>
+        </div>
+        <div class="screening-stage rv">
+          <img id="featured-reel-poster" src="https://images.unsplash.com/photo-1606111267467-0f91f27e979d?auto=format&fit=crop&q=80&w=1600" alt="Featured reel placeholder">
+          <div class="screening-stage__ui">
+            <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;">
+              <span class="sample-tag">Upcoming · Reel slot</span>
+              <span style="font-size:0.85rem;font-weight:700;opacity:0.85;">16:9 widescreen</span>
+            </div>
+            <button type="button" class="play-btn" id="featured-reel-play" aria-label="Open featured reel preview">▶</button>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;">
+              <div>
+                <h3 style="font-size:clamp(1.4rem,3vw,2.2rem);">Featured Student Reel</h3>
+                <p style="opacity:0.82;font-size:0.96rem;">Raw sound, movement, and overlooked light — edit coming soon.</p>
+              </div>
+              <span class="eyebrow">Embed ready</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar for Film Grid -->
+    <div class="filter-bar" role="region" aria-label="Filter films by type">
+      <div class="filter-bar__inner">
+        <div class="pill-row">
+          <button type="button" class="pill" data-film-filter="all" aria-pressed="true">All types</button>
+          <button type="button" class="pill" data-film-filter="events" aria-pressed="false">Events</button>
+          <button type="button" class="pill" data-film-filter="ministry" aria-pressed="false">Ministry</button>
+          <button type="button" class="pill" data-film-filter="nature" aria-pressed="false">Nature</button>
+          <button type="button" class="pill" data-film-filter="behind" aria-pressed="false">Behind the lens</button>
+        </div>
+        <span class="filter-count" id="film-count" aria-live="polite">5 reel slots</span>
+      </div>
+    </div>
+
+    <!-- Video Grid -->
+    <section class="pad-sm ink">
+      <div class="wrap">
+        <div class="film-grid" id="film-grid"></div>
+      </div>
+    </section>
+
+    <!-- My Approach to Filming -->
+    <section class="pad lime">
+      <div class="wrap">
+        <div class="stack-sm rv">
+          <span class="eyebrow">How I shoot motion</span>
+          <h2>My approach<br>to filming.</h2>
+          <p class="lead">Still frames taught me patience. Moving images teach me to listen.</p>
+        </div>
+        <div class="bento bento--3">
+          <div class="card ink rv">
+            <span class="card__num">01 · Sound first</span>
+            <h3>Let the room speak</h3>
+            <p>A real laugh, worship filling the hall, wind through grass — audio gives a video its heartbeat long before music does.</p>
+          </div>
+          <div class="card white rv rv-delay-1">
+            <span class="card__num">02 · Move quietly</span>
+            <h3>No stiff re-takes</h3>
+            <p>I stay light on my feet and let moments unfold naturally, rather than pausing your celebration to perform for the lens.</p>
+          </div>
+          <div class="card pink rv rv-delay-2">
+            <span class="card__num">03 · Honest edits</span>
+            <h3>Cut for feeling</h3>
+            <p>Short, warm timelines built around emotion and rhythm instead of flashy transitions that distract from your story.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Studying Band -->
+    <section class="pad paper">
+      <div class="wrap bento bento--2" style="margin-top:0;align-items:stretch;">
+        <div class="card tang rv">
+          <span class="eyebrow" style="width:fit-content;">Always a student</span>
+          <h2>Learning the craft at Victoria University.</h2>
+          <p class="lead">I am a videography student — not a lecturer or a giant studio pretending otherwise. Every class sharpens how I frame, light, record, and edit your film.</p>
+        </div>
+        <div class="card white rv rv-delay-1" style="border:2px solid rgba(20,16,43,0.1);">
+          <span class="eyebrow" style="width:fit-content;">Want to shoot together?</span>
+          <h3>Honest scope &amp; clear scheduling.</h3>
+          <ul class="card__list">
+            <li>Weekday filming planned carefully around classes and exams</li>
+            <li>Weekends and holidays booked first come, first served</li>
+            <li>Combine videography with photography in one simple conversation</li>
+          </ul>
+          <a class="btn btn--blue" href="book.html?service=Videography" style="width:fit-content;">Check availability →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Step CTA -->
+    <section class="next-step pink">
+      <div class="next-step__inner">
+        <div class="stack-sm">
+          <span class="eyebrow">Next step</span>
+          <h2>Paint &amp; pixels<br>await next.</h2>
+          <p class="lead">Explore custom paintings, logos, and poster design — or book film coverage now.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lime" href="art.html">Next: Art &amp; design →</a>
+          <a class="btn btn--ghost" href="book.html?service=Videography">Book videography</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="film-modal" class="film-modal" aria-labelledby="film-modal-title">
+    <div class="film-modal__head">
+      <div>
+        <div id="film-modal-meta" style="font-size:0.75rem;font-weight:800;letter-spacing:0.1em;color:var(--lime);"></div>
+        <h3 id="film-modal-title" style="margin-top:4px;">Reel preview</h3>
+      </div>
+      <button type="button" class="btn btn--ghost" id="film-modal-close" style="min-height:42px;padding:8px 16px;">Close ✕</button>
+    </div>
+    <div class="film-modal__body">
+      <div class="film-modal__frame" id="film-modal-frame"></div>
+      <p id="film-modal-summary" style="opacity:0.86;"></p>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="footer-wordmark" href="index.html">ace</a>
+        <p style="opacity:0.8;">Ceasar Enyakoit<br>Jinja, Uganda</p>
+        <p style="opacity:0.65;font-size:0.9rem;margin-top:10px;">Videography student at Victoria University · Photographer · Painter · Brand designer.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="photos.html">Photos</a></li>
+          <li><a href="films.html">Films</a></li>
+          <li><a href="art.html">Art &amp; design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="services.html">Services &amp; FAQs</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="book.html">Book a date</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul id="footer-contacts"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Ace by Ceasar Enyakoit.</span>
+      <span>Sample media marked clearly until replaced with Ceasar’s work.</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
